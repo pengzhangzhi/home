@@ -1,0 +1,63 @@
+{% assign r = site.data.research %}
+<section class="research" aria-labelledby="research">
+  <h2 id="research">Research</h2>
+  <div class="research-block">
+    <h3 class="research-label" id="methods">Methods</h3>
+    <div class="research-body">
+      <p>{{ r.methods.intro }}</p>
+      <div class="research-grid">
+        {% for group in r.methods.groups %}
+        <div class="research-group">
+          <h4>{{ group.title }}</h4>
+          <p class="research-note">{{ group.question }}</p>
+          <ul role="list">
+            {% for paper in group.papers %}
+            <li><a href="{{ paper.url }}">{{ paper.name }}</a>{% if paper.venue %} <span class="research-venue">{{ paper.venue }}</span>{% endif %}</li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <div class="research-block">
+    <h3 class="research-label" id="applications">Applications</h3>
+    <div class="research-body">
+      <p>{{ r.applications.intro }}</p>
+      <div class="research-grid">
+        {% for group in r.applications.groups %}
+        <div class="research-group">
+          <h4>{{ group.title }}</h4>
+          <p class="research-note">{{ group.description }}</p>
+          {% for row in group.rows %}
+          {% if row.label %}<p class="research-sublabel">{{ row.label }}</p>{% endif %}
+          <ul role="list">
+            {% for paper in row.papers %}
+            <li><a href="{{ paper.url }}">{{ paper.name }}</a>{% if paper.venue %} <span class="research-venue">{{ paper.venue }}</span>{% endif %}</li>
+            {% endfor %}
+          </ul>
+          {% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <div class="research-block">
+    <h3 class="research-label" id="open-science">Open science <span>&amp; community</span></h3>
+    <div class="research-body">
+      <p>{{ r.open_science.intro }}</p>
+      <div class="research-cards">
+        {% for card in r.open_science.cards %}
+        <article class="research-card">
+          <p class="research-kind">{{ card.kind }}</p>
+          <h4><a href="{{ card.url }}">{{ card.title }}</a></h4>
+          <p>{{ card.text }}</p>
+          {% if card.repo %}<a class="project-stars" href="https://github.com/{{ card.repo }}/stargazers" data-github-repo="{{ card.repo }}" aria-label="View {{ card.title }} stars on GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><span>View stars on GitHub</span></a>{% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

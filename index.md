@@ -11,20 +11,7 @@ I have also interned at NVIDIA Research and ByteDance Seed.
 
  
 
-<div class="north-star-callout">
-  <p class="north-star-callout__lead">I keep reminding myself this:</p>
-  <figure class="north-star-callout__figure">
-    <img fetchpriority="high" width="1456" height="1080" decoding="async" src="./assets/img/impact-of-your-work.png" alt="A figure titled The impact of your work, showing impact rising sharply only when the work becomes creative, original, and good." />
-  </figure>
-</div>
-
-
-Long-term problems I'm pursuing:
-<!-- ## Research Interests -->
-
-- **Generative Models**
--  **Protein Design** 
-
+{% include research.html %}
 
 
 ## News
@@ -36,8 +23,6 @@ Long-term problems I'm pursuing:
 
 
 
-
-{% include open-source-projects.html %}
 
 {% include_relative _includes/publications.md %}
 

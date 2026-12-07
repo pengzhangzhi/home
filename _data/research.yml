@@ -1,0 +1,148 @@
+# Content of the Research section on the homepage (_includes/research.html).
+# Each paper: name (short), url, and a tag (venue with year, or just the year).
+
+methods:
+  intro: "Four questions run through my methods work:"
+  groups:
+    - title: Generative processes
+      question: What should a model generate next, and when should it revise?
+      papers:
+        - name: Path Planning (P2)
+          url: https://arxiv.org/abs/2502.03540
+          venue: "DeLTa@ICLR'25 Outstanding Paper"
+        - name: PAPL
+          url: https://arxiv.org/abs/2509.23405
+          venue: "ICLR'26 Oral"
+        - name: Corrective DLMs
+          url: https://arxiv.org/abs/2512.15596
+          venue: "NeurIPS'26"
+    - title: Efficient generation
+      question: How few steps, and how little compute, does generation need?
+      papers:
+        - name: Coupling Models
+          url: https://arxiv.org/abs/2605.07193
+          venue: "NeurIPS'26"
+        - name: Normalizing Flow Maps
+          url: https://arxiv.org/abs/2610.22711
+          venue: "2026"
+        - name: Expert-Choice Routing
+          url: https://arxiv.org/abs/2604.01622
+          venue: "COLM'26"
+    - title: Representation & transfer
+      question: How should models learn, and reuse what other models know?
+      papers:
+        - name: "Don't Retrain, Align"
+          url: https://arxiv.org/abs/2605.06885
+          venue: "2026"
+        - name: PTM-Mamba
+          url: https://www.nature.com/articles/s41592-025-02656-9
+          venue: "Nature Methods 2025"
+        - name: EvoFlow-RNA
+          url: https://doi.org/10.1101/2025.02.25.639942
+          venue: "2025"
+        - name: Antibody LM
+          url: https://doi.org/10.1093/bib/bbae245
+          venue: "Brief. Bioinform. 2024"
+    - title: Guidance & control
+      question: How do we steer a model toward what we want?
+      papers:
+        - name: DDPP
+          url: https://arxiv.org/abs/2410.08134
+          venue: "ICLR'25"
+        - name: Off-Manifold Collapse
+          url: https://arxiv.org/abs/2608.18597
+          venue: "2026"
+
+applications:
+  intro: "The methods are developed on, and motivated by, two domains:"
+  groups:
+    - title: Language
+      description: Diffusion language models as a faster, more flexible alternative to autoregressive ones.
+      rows:
+        - papers:
+            - name: Open-dLLM
+              url: https://github.com/pengzhangzhi/Open-dLLM
+            - name: Path Planning (P2)
+              url: https://arxiv.org/abs/2502.03540
+              venue: "DeLTa@ICLR'25 Outstanding Paper"
+            - name: PAPL
+              url: https://arxiv.org/abs/2509.23405
+              venue: "ICLR'26 Oral"
+            - name: "Don't Retrain, Align"
+              url: https://arxiv.org/abs/2605.06885
+              venue: "2026"
+            - name: Coupling Models
+              url: https://arxiv.org/abs/2605.07193
+              venue: "NeurIPS'26"
+            - name: Corrective DLMs
+              url: https://arxiv.org/abs/2512.15596
+              venue: "NeurIPS'26"
+    - title: Biology & medicine
+      description: Learning biological representations and designing molecules with a desired structure or function.
+      rows:
+        - label: Proteins
+          papers:
+            - name: PTM-Mamba
+              url: https://www.nature.com/articles/s41592-025-02656-9
+              venue: "Nature Methods 2025"
+            - name: Proteus
+              url: https://openreview.net/forum?id=IckJCzsGVS
+              venue: "ICML'24"
+            - name: Antibody Diffusion
+              url: https://doi.org/10.1101/2023.09.25.559190
+              venue: "2023"
+            - name: Antibody LM
+              url: https://doi.org/10.1093/bib/bbae245
+              venue: "Brief. Bioinform. 2024"
+            - name: IDP Binders (review)
+              url: https://doi.org/10.1016/j.sbi.2026.103256
+              venue: "2026"
+        - label: RNA
+          papers:
+            - name: EvoFlow-RNA
+              url: https://doi.org/10.1101/2025.02.25.639942
+              venue: "2025"
+            - name: AptaBLE
+              url: https://doi.org/10.64898/2026.01.06.698056
+              venue: "2026"
+            - name: E2Efold-3D
+              url: https://arxiv.org/abs/2207.01586
+              venue: "2022"
+        - label: Medicine
+          papers:
+            - name: Immunogen Design
+              url: https://doi.org/10.64898/2026.08.02.742375
+              venue: "2026"
+            - name: Synthetic Echocardiograms
+              url: https://scholar.google.com/scholar?q=%22Synthetic+Echocardiograms+from+Diffusion+Models+in+Rare+Cardiovascular+Disease%22
+              venue: "2026"
+
+open_science:
+  intro: >-
+    I care about making research open and usable by others. Every first-author
+    paper of mine ships with code, and I build tools, teach and organize so that
+    more people can work on these problems.
+  cards:
+    - kind: Open source
+      title: Open-dLLM
+      url: https://github.com/pengzhangzhi/Open-dLLM
+      repo: pengzhangzhi/Open-dLLM
+      text: An open diffusion language model for code, with pretraining, evaluation, inference and checkpoints.
+    - kind: Open source
+      title: faplm
+      url: https://github.com/pengzhangzhi/faplm
+      repo: pengzhangzhi/faplm
+      text: A drop-in, efficient PyTorch implementation of protein language models.
+    - kind: Research tool
+      title: Fig1-Atlas
+      url: https://pengzhangzhi.github.io/Fig1-Atlas/
+      repo: pengzhangzhi/Fig1-Atlas
+      text: Figure 1 templates from ICLR, ICML and NeurIPS 2026, searchable by what the figure argues.
+    - kind: Community
+      title: NonAR-LM Workshop
+      url: https://pengzhangzhi.github.io/NonAR-LM/
+      text: Co-organizer of the COLM 2026 workshop on non-autoregressive language models, San Francisco.
+    - kind: Teaching
+      title: ENAR 2026 Short Course
+      url: https://pengzhangzhi.github.io/ENAR26-Course-Homepage
+      text: Generative models for protein, cell and biomedical data, taught with Anru Zhang and Alex Tong.

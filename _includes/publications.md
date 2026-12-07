@@ -1,5 +1,4 @@
-<h2 id="publications">Publications</h2>
-<p>Transparency and reproducibility are important to me. I ensure open code accompanying my first-author publications. Below are selected papers. Please refer to my <a href="https://scholar.google.co.uk/citations?hl=en&amp;user=bZwJ9oUAAAAJ">Google Scholar</a> for complete publications.</p>
+<h2 id="publications">Selected Publications</h2>
 
 <nav class="publication-topics" aria-label="Publication topics">
 {% for topic in site.data.publications.groups %}
