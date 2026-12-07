@@ -1,0 +1,166 @@
+% Fred Zhangzhi Peng -- research CV
+% Build:  tectonic cv/curriculum_vitae.tex  &&  cp cv/curriculum_vitae.pdf assets/curriculum_vitae.pdf
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{XCharter}
+\usepackage[top=0.55in,bottom=0.5in,left=0.72in,right=0.72in]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{navy}{HTML}{1F3A6B}
+\definecolor{muted}{HTML}{555555}
+\hypersetup{pdftitle={Fred Zhangzhi Peng -- CV},pdfauthor={Fred Zhangzhi Peng}}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\emergencystretch=1.5em
+
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[{\color{navy}\vspace{1pt}\titlerule}]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+\newcommand{\lnk}[2]{\href{#1}{\textcolor{navy}{#2}}}
+\newcommand{\me}[1]{\textbf{#1}}
+\newcommand{\sep}{\unskip\enspace\textperiodcentered\enspace\ignorespaces}
+% \entry{left}{right}
+\newcommand{\entry}[2]{\par\vspace{3pt}\noindent #1\hfill{\color{muted}#2}\par}
+% \theme{title}{question}
+\newcommand{\theme}[2]{\par\vspace{7pt}\noindent{\bfseries\color{navy}#1}\enspace{\itshape #2}\par\vspace{2pt}}
+% \paper{title}{authors}{venue and links}
+\newcommand{\paper}[3]{\item \textbf{#1}\\{\small #2. #3}}
+
+\setlist[itemize]{leftmargin=1.1em,itemsep=2pt,topsep=2pt,parsep=0pt,label=\textbullet}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries\color{navy} Fred Zhangzhi Peng}\\[4pt]
+  Ph.D. candidate, Computational Biology and Bioinformatics, Duke University \sep Durham, NC\\[2pt]
+  {\small
+  \lnk{mailto:zhangzhi.peng@duke.edu}{zhangzhi.peng@duke.edu} \sep
+  \lnk{https://pengzhangzhi.github.io/home/}{pengzhangzhi.github.io/home} \sep
+  \lnk{https://github.com/pengzhangzhi}{GitHub} \sep
+  \lnk{https://scholar.google.co.uk/citations?hl=en&user=bZwJ9oUAAAAJ}{Google Scholar} \sep
+  \lnk{https://linkedin.com/in/fred-zhangzhi-peng-90092b273}{LinkedIn}}
+\end{center}
+\vspace{-6pt}
+
+\section{Education}
+\entry{\textbf{Duke University} --- Ph.D., Computational Biology and Bioinformatics}{2024 -- May 2027 (expected)}
+Advisors: Anru R. Zhang, Alexander Tong, Christian Dallago
+\entry{\textbf{East China Jiaotong University} --- B.E., Computer Science \sep GPA 3.72/4.0}{2019 -- 2023}
+
+\section{Industry Research Experience}
+\entry{\textbf{NVIDIA Research} --- Research Intern}{May -- Nov 2026}
+\begin{itemize}\item Protein binder design from sequence alone.\end{itemize}
+\entry{\textbf{ByteDance Seed, AI for Science} --- Research Intern}{May -- Aug 2025}
+\begin{itemize}\item Protein multiple-sequence-alignment (MSA) pretraining.\end{itemize}
+
+\section{Research and Publications}
+I develop generative models, mainly discrete diffusion and language models, for language and biology. My methods
+work follows four questions, and papers are grouped under the question they address ($^{*}$ equal contribution).
+
+\theme{Generative processes.}{What should a model generate next, and when should it revise?}
+\begin{itemize}
+\paper{Planner Aware Path Learning in Diffusion Language Models Training}
+  {\me{F. Z. Peng}, Z. Bezemek, J. Rector-Brooks, S. Zhang, A. R. Zhang, M. Bronstein, A. J. Bose, A. Tong}
+  {\textbf{ICLR 2026, Oral.} \lnk{https://arxiv.org/abs/2509.23405}{arXiv:2509.23405}}
+\paper{Path Planning for Masked Diffusion Model Sampling}
+  {\me{F. Z. Peng}$^{*}$, Z. Bezemek$^{*}$, S. Patel, J. Rector-Brooks, S. Yao, A. J. Bose, A. Tong, P. Chatterjee}
+  {DeLTa Workshop at ICLR 2025, \textbf{Outstanding Paper Award.} \lnk{https://arxiv.org/abs/2502.03540}{arXiv:2502.03540}}
+\paper{Corrective Diffusion Language Models}
+  {S. Zhang, \me{F. Z. Peng}, Y. Zhang, J. Pan, G. G. Chrysos}
+  {\textbf{NeurIPS 2026.} \lnk{https://arxiv.org/abs/2512.15596}{arXiv:2512.15596}}
+\end{itemize}
+
+\theme{Efficient generation.}{How few steps, and how little compute, does generation need?}
+\begin{itemize}
+\paper{Coupling Models for One-Step Discrete Generation}
+  {\me{F. Z. Peng}, A. J. Bose, A. R. Zhang, A. Tong}
+  {\textbf{NeurIPS 2026.} \lnk{https://arxiv.org/abs/2605.07193}{arXiv:2605.07193} \sep \lnk{https://github.com/pengzhangzhi/Coupling-Models}{Code}}
+\paper{Normalizing Flow Maps}
+  {F. M. Ruscio, T. J. Hitge, \me{F. Z. Peng}, D. Rehman, Z. W. Blasingame, N. M. Boffi, M. M. Bronstein, A. Tong, A. J. Bose}
+  {Preprint, \lnk{https://arxiv.org/abs/2610.22711}{arXiv:2610.22711} (2026)}
+\paper{Expert-Choice Routing Enables Adaptive Computation in Diffusion Language Models}
+  {S. Zhang, C. Zhuang, C. Cui, Z. Yang, \me{F. Z. Peng}, Y. Zhang, H. Bai, Z. Jia, Y. Zhou, G. Chen, M. Liu}
+  {\textbf{COLM 2026.} \lnk{https://arxiv.org/abs/2604.01622}{arXiv:2604.01622}}
+\end{itemize}
+
+\theme{Representation and transfer.}{How should models learn, and reuse what other models know?}
+\begin{itemize}
+\paper{Don't Retrain, Align: Adapting Autoregressive LMs to Diffusion LMs via Representation Alignment}
+  {\me{F. Z. Peng}, A. Fox, A. R. Zhang, A. Tong}
+  {Preprint, \lnk{https://arxiv.org/abs/2605.06885}{arXiv:2605.06885} (2026) \sep \lnk{https://github.com/pengzhangzhi/Open-dLLM}{Code}}
+\paper{PTM-Mamba: A PTM-Aware Protein Language Model with Bidirectional Gated Mamba Blocks}
+  {\me{F. Z. Peng}, C. Wang, T. Chen, B. Schussheim, S. Vincoff, P. Chatterjee}
+  {\textbf{Nature Methods} 22, 945--949 (2025). \lnk{https://www.nature.com/articles/s41592-025-02656-9}{Paper} \sep \lnk{https://github.com/programmablebio/ptm-mamba}{Code}}
+\paper{EvoFlow-RNA: Generating and Representing Non-Coding RNA with a Language Model}
+  {S. Patel, \me{F. Z. Peng}, K. Fraser, A. D. Friedman, P. Chatterjee, S. Yao}
+  {\lnk{https://doi.org/10.1101/2025.02.25.639942}{bioRxiv} (2025)}
+\paper{Accurate Prediction of Antibody Function and Structure Using Bio-Inspired Antibody Language Model}
+  {H. Jing, Z. Gao, S. Xu, T. Shen, \me{Z. Peng}, S. He, T. You, S. Ye, W. Lin, S. Sun}
+  {\lnk{https://doi.org/10.1093/bib/bbae245}{Briefings in Bioinformatics} 25(4), bbae245 (2024)}
+\end{itemize}
+
+\theme{Guidance and control.}{How do we steer a model toward what we want?}
+\begin{itemize}
+\paper{Steering Masked Discrete Diffusion Models via Discrete Denoising Posterior Prediction}
+  {J. Rector-Brooks, M. Hasan, \me{Z. Peng}, Z. Quinn, C. Liu, S. Mittal, N. Dziri, M. Bronstein, Y. Bengio, P. Chatterjee, A. Tong, A. J. Bose}
+  {\textbf{ICLR 2025.} \lnk{https://arxiv.org/abs/2410.08134}{arXiv:2410.08134}}
+\paper{Off-Manifold Collapse in Guided Protein Language Models}
+  {S. Zhang, X. Liu, \me{F. Z. Peng}, Z. Yang, S. Wu, Y. Ma, J. Zhang}
+  {Preprint, \lnk{https://arxiv.org/abs/2608.18597}{arXiv:2608.18597} (2026)}
+\end{itemize}
+
+\theme{Biological and biomedical design.}{Where the methods are applied and tested.}
+\begin{itemize}
+\paper{Proteus: Exploring Protein Structure Generation for Enhanced Designability and Efficiency}
+  {C. Wang, Y. Qu, \me{Z. Peng}, Y. Wang, H. Zhu, D. Chen, L. Cao}
+  {\textbf{ICML 2024.} \lnk{https://openreview.net/forum?id=IckJCzsGVS}{Paper} \sep \lnk{https://github.com/Wangchentong/Proteus}{Code}}
+\paper{Generative Diffusion Models for Antibody Design, Docking, and Optimization}
+  {\me{Z. Peng}, C. Han, X. Wang, D. Li, F. Yuan}
+  {\lnk{https://doi.org/10.1101/2023.09.25.559190}{bioRxiv} (2023) \sep \lnk{https://github.com/pengzhangzhi/ab_opt}{Code}}
+\paper{Epitope-Focused Immunogens Confer Broad Protection against Coronaviruses}
+  {M. Li, Q. Chen, J. Seo, Y. Liu, \me{F. Z. Peng}, K. Huang, Z. Dai, C. Chen, Z. Zhang, J. Zhao, Z. Wang, F. Yuan, X. Ma, D. R. Martinez, D. Li}
+  {\lnk{https://doi.org/10.64898/2026.08.02.742375}{bioRxiv} (2026)}
+\paper{AptaBLE: A Deep Learning Platform for Aptamer Generation and Analysis}
+  {S. Patel, K. Fraser, D. Gandavadi, A. Dwivedy, X. Wang, \me{F. Z. Peng}, P. Chatterjee, S. Yao}
+  {\lnk{https://doi.org/10.64898/2026.01.06.698056}{bioRxiv} (2026)}
+\paper{Synthetic Echocardiograms from Diffusion Models in Rare Cardiovascular Disease}
+  {P. Lyu, R. Henao, L. C. Kwee, \me{F. Z. Peng}, M. Hurdle, S. Vemulapalli, S. H. Shah, M. G. Khouri, A. Zhang}
+  {\lnk{https://doi.org/10.64898/2026.09.14.26363024}{medRxiv} (2026)}
+\paper{Frontiers and Challenges in the Design of Binders for Intrinsically Disordered Proteins}
+  {C. Wang, Y. Zhang, M. Fang, \me{Z. Peng}, L. Cao}
+  {\lnk{https://doi.org/10.1016/j.sbi.2026.103256}{Current Opinion in Structural Biology} 98, 103256 (2026)}
+\paper{E2Efold-3D: End-to-End Deep Learning Method for Accurate de novo RNA 3D Structure Prediction}
+  {T. Shen, Z. Hu, \me{Z. Peng}, J. Chen, P. Xiong, L. Hong, L. Zheng, Y. Wang, I. King, S. Wang, S. Sun, Y. Li}
+  {Preprint, \lnk{https://arxiv.org/abs/2207.01586v1}{arXiv:2207.01586} (2022)}
+\end{itemize}
+
+\section{Open Science and Community}
+\entry{\textbf{Open-dLLM} --- Creator \sep \lnk{https://github.com/pengzhangzhi/Open-dLLM}{github.com/pengzhangzhi/Open-dLLM}}{650+ GitHub stars}
+\begin{itemize}\item Open release of the full diffusion-LLM stack for code generation in one repository: data, pretraining,
+inference, evaluation and checkpoints.\end{itemize}
+\entry{\textbf{FAPLM} --- Creator \sep \lnk{https://github.com/pengzhangzhi/faplm}{github.com/pengzhangzhi/faplm}}{160+ GitHub stars}
+\begin{itemize}\item Drop-in PyTorch implementation of protein language models (ESM-2, ESM-C, ProGen2) with FlashAttention
+support, keeping the official APIs and checkpoints.\end{itemize}
+\entry{\textbf{Fig1-Atlas} --- Creator \sep \lnk{https://pengzhangzhi.github.io/Fig1-Atlas/}{pengzhangzhi.github.io/Fig1-Atlas}}{150+ GitHub stars}
+\begin{itemize}\item Figure 1 templates from ICLR, ICML and NeurIPS 2026, searchable by what the figure argues.\end{itemize}
+\entry{\textbf{NonAR-LM Workshop at COLM 2026} --- Co-organizer \sep \lnk{https://pengzhangzhi.github.io/NonAR-LM/}{pengzhangzhi.github.io/NonAR-LM}}{Oct 2026}
+\begin{itemize}\item Workshop on non-autoregressive language models for fast and flexible text generation, San Francisco.\end{itemize}
+\entry{\textbf{ENAR 2026 Spring Meeting} --- Short course instructor \sep \lnk{https://pengzhangzhi.github.io/ENAR26-Course-Homepage}{course page}}{Mar 2026}
+\begin{itemize}\item ``Generative Models for Protein, Cell, and Biomedical Data,'' taught with Anru R. Zhang and Alexander Tong.\end{itemize}
+
+\section{Honors and Service}
+\begin{itemize}
+\item Oral presentation, ICLR 2026 (Planner Aware Path Learning)
+\item Outstanding Paper Award, DeLTa Workshop at ICLR 2025 (Path Planning, co-first author)
+\item NSF Travel Award, CIKM 2024 \sep Duke BME Travel Award, BMES 2024
+\item Reviewer: NeurIPS 2025, ICLR 2025, KDD 2025; IEEE/ACM TCBB; Computational and Structural Biotechnology Journal
+\end{itemize}
+
+\end{document}

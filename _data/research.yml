@@ -114,7 +114,7 @@ applications:
               url: https://doi.org/10.64898/2026.08.02.742375
               venue: "2026"
             - name: Synthetic Echocardiograms
-              url: https://scholar.google.com/scholar?q=%22Synthetic+Echocardiograms+from+Diffusion+Models+in+Rare+Cardiovascular+Disease%22
+              url: https://doi.org/10.64898/2026.09.14.26363024
               venue: "2026"
 
 open_science:
